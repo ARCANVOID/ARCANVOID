@@ -1,5 +1,5 @@
 # 💫 About Me: 
-👋Hi! I'm ARCANVOID<br>🖥️This account is for testing and playing<br>👀I develop projects in Python, Java and Flutter<br>🎈I'm keenly interested in frying my brain<br>😄Pronouns: He/Him<br>⚡Fun Fact: I love me. Yay!
+👋Hi! I'm ARCANVOID<br>🖥️This account is for testing and playing<br>👀I develop projects in Python, Java and Flutter<br>🎈I'm keenly interested in frying my brain<br>⚡Pronouns: He/Him<br>😄Fun Fact: I love me. Yay!
 
 
 ## 🌐 Socials:
