@@ -1,5 +1,5 @@
-# 💫 About Me:
-🖥️This account is for testing and playing<br>👀I develop projects in both Python, Java and Flutter<br>🎈I'm keenly interested in burning out my brain<br>😄Pronouns: He/Him<br>⚡Fun Fact: I love me. Yay!
+# 💫 About Me: 
+👋Hi! I'am @ARCANVOID<br>🖥️This account is for testing and playing<br>👀I develop projects in Python, Java and Flutter<br>🎈I'm keenly interested in frying my brain<br>😄Pronouns: He/Him<br>⚡Fun Fact: I love me. Yay!
 
 
 ## 🌐 Socials:
@@ -10,8 +10,3 @@
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://visitcount.itsvg.in/api?id=ARCANVOID&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
